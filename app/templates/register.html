@@ -1,0 +1,47 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="d-flex justify-content-center align-items-center" style="min-height: 80vh;">
+    <div class="col-md-5 col-lg-4 fade-in-up">
+        
+        <div class="glass-card text-center">
+            
+            <div class="mb-4">
+                <span class="fa-stack fa-3x">
+                    <i class="fas fa-circle fa-stack-2x text-info opacity-25"></i>
+                    <i class="fas fa-user-plus fa-stack-1x text-info"></i>
+                </span>
+            </div>
+
+            <h3 class="fw-bold mb-1">Crear Cuenta</h3>
+            <p class="text-muted mb-4">Únete al Portal de Oposiciones</p>
+
+            <form method="POST">
+                <div class="form-floating mb-3 text-start">
+                    <input type="text" name="username" class="form-control" id="regUser" placeholder="Usuario" required>
+                    <label for="regUser"><i class="fas fa-user me-2"></i>Elige un Usuario</label>
+                </div>
+                
+                <div class="form-floating mb-3 text-start">
+                    <input type="password" name="password" class="form-control" id="regPass" placeholder="Contraseña" required>
+                    <label for="regPass"><i class="fas fa-lock me-2"></i>Contraseña</label>
+                </div>
+
+                <div class="form-floating mb-4 text-start">
+                    <input type="password" name="confirm_password" class="form-control" id="regConfirm" placeholder="Repetir" required>
+                    <label for="regConfirm"><i class="fas fa-check-circle me-2"></i>Repetir Contraseña</label>
+                </div>
+
+                <button type="submit" class="btn btn-info text-white w-100 py-3 mb-3 fw-bold">
+                    REGISTRARSE <i class="fas fa-arrow-right ms-2"></i>
+                </button>
+            </form>
+            
+            <div class="mt-3">
+                <span class="text-muted">¿Ya tienes cuenta?</span>
+                <a href="{{ url_for('main.login') }}" class="text-info fw-bold text-decoration-none">Inicia Sesión</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

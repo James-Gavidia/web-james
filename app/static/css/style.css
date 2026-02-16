@@ -1,0 +1,122 @@
+/* --- FONDO ANIMADO --- */
+body {
+    background: linear-gradient(-45deg, #FF3CAC, #784BA0, #2B86C5);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    padding-bottom: 50px;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* --- NAVBAR --- */
+.navbar {
+    background: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 15px 0;
+}
+.navbar-brand {
+    font-weight: 800;
+    color: #784BA0 !important;
+    font-size: 1.5rem;
+}
+
+/* --- TARJETAS SÓLIDAS (SOLUCIÓN AL PANEL INVISIBLE) --- */
+.oposicion-card {
+    background-color: #ffffff; /* BLANCO PURO, NADA DE TRANSPARENCIA */
+    border-radius: 15px;
+    border: none; /* Sin bordes, solo sombra */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2); /* Sombra fuerte para separar del fondo */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden; /* Para que nada se salga de los bordes redondos */
+    height: 100%; /* Para igualar alturas */
+    display: flex;
+    flex-direction: column;
+}
+
+.oposicion-card:hover {
+    transform: translateY(-10px); /* Sube al pasar el ratón */
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.oposicion-card .card-body {
+    padding: 25px;
+    flex: 1; /* Esto hace que el botón siempre se quede abajo alineado */
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- TÍTULOS Y TEXTOS DENTRO DE LA TARJETA --- */
+.card-title {
+    color: #2c3e50;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.info-box {
+    background-color: #f0f2f5;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 15px 0;
+    text-align: center;
+    border: 1px solid #e1e4e8;
+}
+
+/* --- BOTONES --- */
+.btn {
+    border-radius: 50px;
+    font-weight: 700;
+    padding: 10px 25px;
+    border: none;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: all 0.3s;
+}
+
+.btn-primary { background: #2B86C5; color: white; }
+.btn-info { background: #0dcaf0; color: white; }
+.btn-success { background: #00b894; color: white; }
+
+/* Botón Gestionar: GRANDE Y VISIBLE */
+.btn-gestionar {
+    background: linear-gradient(90deg, #784BA0, #2B86C5);
+    color: white !important;
+    width: 100%;
+    display: block;
+    margin-top: auto; /* Empuja el botón al fondo de la tarjeta */
+}
+
+.btn-gestionar:hover {
+    filter: brightness(1.2);
+    transform: scale(1.02);
+}
+
+/* --- GRID LAYOUT FIX --- */
+/* Esto asegura que las columnas funcionen y no se estiren al 100% */
+.row {
+    margin-right: -15px;
+    margin-left: -15px;
+}
+/* --- TARJETA DE LOGIN (Caja Blanca Sólida) --- */
+.glass-card {
+    background-color: #ffffff; /* Blanco puro para máximo contraste */
+    border-radius: 20px;       /* Bordes redondeados modernos */
+    box-shadow: 0 20px 50px rgba(0,0,0,0.3); /* Sombra fuerte y difusa */
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    padding: 40px;             /* Espacio interior para que respire */
+    
+    /* Asegura que el texto se vea bien */
+    color: #333; 
+}
+
+/* Un pequeño efecto al pasar el ratón para darle vida */
+.glass-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 25px 60px rgba(0,0,0,0.4);
+    transition: all 0.3s ease;
+}
